@@ -1,6 +1,12 @@
 # STRATA
 
+[![CI](https://github.com/nrlartt/strata-terminal/actions/workflows/ci.yml/badge.svg)](https://github.com/nrlartt/strata-terminal/actions/workflows/ci.yml)
+[![Live Terminal](https://img.shields.io/badge/Terminal-Live%20on%20Railway-00D182?style=flat)](https://web-production-4d31135a.up.railway.app)
+[![License: MIT](https://img.shields.io/badge/License-MIT-4C8DFF.svg)](LICENSE)
+
 **STRATA** is an institutional multi-asset Liquidity-Adjusted Tail Risk (Cornish-Fisher VaR, Expected Shortfall, LVaR) and Almgren-Chriss Optimal DEX Execution terminal for Solana portfolios, tokenized real-world equities (RWAs), and perpetual futures.
+
+**Live Production Terminal:** https://web-production-4d31135a.up.railway.app
 
 ![STRATA Risk Matrix](docs/screenshots/01-risk-matrix.png)
 
@@ -40,6 +46,20 @@
 |---|---|
 | ![Hedge & RWA](docs/screenshots/04-hedge-rwa.png) | ![Liquidity Radar](docs/screenshots/05-liquidity-radar.png) |
 
+| Block-Bootstrap Monte Carlo | Global `⌘K` Command Palette |
+|---|---|
+| ![Monte Carlo Fan Chart](docs/screenshots/06-monte-carlo.png) | ![Command Palette](docs/screenshots/07-command-palette.png) |
+
+---
+
+## Documentation
+
+- [System Architecture](docs/ARCHITECTURE.md) — Server-side CoinGecko 3-tier proxy, caching/SWR, quantitative engines, and Solana integration diagram
+- [Quantitative Methodology](docs/METHODOLOGY.md) — Formal mathematical specification for all 8 models (`CF-VaR`, `ES`, `LVaR`, `Kupiec POF`, `Min-LVaR`, `Monte Carlo`, `Almgren-Chriss`, `Cross-DEX Split`, `Perp OLS Hedge`)
+- [Server API Reference](docs/API.md) — Endpoint reference across all 9 Next.js App Router handlers
+- [Security Policy](SECURITY.md) — Secret isolation, read-only wallet scope, SPL Memo signing boundaries, and anti-spoof guards
+- [MIT License](LICENSE) — Copyright (c) 2026 `nrlartt`
+
 ---
 
 ## How CoinGecko API Is Used
@@ -74,8 +94,8 @@ Market data provided by [CoinGecko](https://www.coingecko.com/en/api). Onchain D
 ## Setup & Configuration
 
 ```bash
-git clone <repository-url>
-cd geckotrading
+git clone https://github.com/nrlartt/strata-terminal.git
+cd strata-terminal
 npm install
 cp .env.example .env
 ```
