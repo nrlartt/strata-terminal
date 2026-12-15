@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background-color: #060709;
+  color: #edf1f7;
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #060709;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1d212a;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2b3240;
+}
+
+.strata-wallet-btn .wallet-adapter-button {
+  background-color: #0f1218 !important;
+  border: 1px solid #1d212a !important;
+  color: #edf1f7 !important;
+  height: 28px !important;
+  padding: 0 10px !important;
+  border-radius: 2px !important;
+  font-size: 11px !important;
+  font-weight: 500 !important;
+  font-family: var(--font-jetbrains-mono), monospace !important;
+  letter-spacing: 0.02em !important;
+  line-height: 1 !important;
+}
+
+.strata-wallet-btn .wallet-adapter-button:hover {
+  background-color: #151922 !important;
+  border-color: #4c8dff !important;
+}
+
+.strata-wallet-btn .wallet-adapter-button-start-icon {
+  width: 13px !important;
+  height: 13px !important;
+  margin-right: 6px !important;
+}
